@@ -1,0 +1,263 @@
+<Defs>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus- Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+    </MusicExpanded.TrackDef>
+
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_MainMenu</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>MainMenu</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_Credits</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Credits</cue>
+	</MusicExpanded.TrackDef>
+	
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_BattleSmall</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>BattleSmall</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_BattleMedium</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_BattleLarge</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>BattleLarge</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_BattleLegendary</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- ===== Anomaly DLC Cues ===== -->
+	<!-- Tier 0 -->
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_SmallShamblerSwarm</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>SmallShamblerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_PsychicRitualSiege</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>PsychicRitualSiege</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_ShamblerAssault</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_CreepJoinerJoin</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>CreepJoinerJoin</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_ShamblerSwarm</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_DistressCall</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>DistressCall</cueData>
+	</MusicExpanded.TrackDef>
+
+	<!-- Tier 1 -->
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_SightstealerArrival</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>SightstealerArrival</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_FleshbeastAttack</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>FleshbeastAttack</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_ChimeraAssault</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>ChimeraAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_HateChanters</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>HateChanters</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_GorehulkAssault</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>GorehulkAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_DevourerAssault</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>DevourerAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_SightstealerSwarm</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>SightstealerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_DevourerWaterAssault</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>DevourerWaterAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_ShamblerSwarmAnimals</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerSwarmAnimals</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_GhoulAttack</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>GhoulAttack</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_MetalHorrorImplantation</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>MetalHorrorImplantation</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_DeathPall</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>DeathPall</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_Revenant</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>Revenant</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_TwistedObelisk</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>TwistedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_CorruptedObelisk</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>CorruptedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_WarpedObelisk</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>WarpedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_MysteriousCargoUnnaturalCorpse</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoUnnaturalCorpse</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_MysteriousCargoGoldenCube</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoGoldenCube</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_MysteriousCargoRevenantSpine</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoRevenantSpine</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_FrenziedAnimals</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>FrenziedAnimals</cueData>
+	</MusicExpanded.TrackDef>
+
+	<!-- Tier 2 -->
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_PitGate</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>PitGate</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_FleshmassHeart</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>FleshmassHeart</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_UnnaturalDarkness</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>UnnaturalDarkness</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Mechanicus - Children of the Omnissiah</label>
+		<defName>ME_40K_Mechanicus_Children_of_the_Omnissiah_Nociosphere</defName>
+		<clipPath>MusicExpanded/Mechanicus/Mechanicus- Children of the Omnissiah</clipPath>
+		<cue>Custom</cue>
+		<cueData>Nociosphere</cueData>
+	</MusicExpanded.TrackDef>
+
+</Defs>

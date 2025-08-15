@@ -1,0 +1,46 @@
+<Defs>
+    <MusicExpanded.ThemeDef>
+        <defName>ME_40K_Mechanicus</defName>
+        <label>Music Expanded: Warhammer 40K: Mechanicus Oops All Children of the Omnisiah Edition</label>
+		<iconPath>UI/Icons/Mechanicus</iconPath>
+        <description>Bring us the toasters we were promised.</description>
+		<tracks>			
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_MainMenu</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_Credits</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_BattleSmall</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_BattleMedium</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_BattleLarge</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_BattleLegendary</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_SmallShamblerSwarm</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_PsychicRitualSiege</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_ShamblerAssault</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_CreepJoinerJoin</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_ShamblerSwarm</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_DistressCall</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_SightstealerArrival</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_FleshbeastAttack</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_ChimeraAssault</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_HateChanters</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_GorehulkAssault</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_DevourerAssault</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_SightstealerSwarm</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_DevourerWaterAssault</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_ShamblerSwarmAnimals</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_GhoulAttack</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_MetalHorrorImplantation</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_DeathPall</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_Revenant</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_TwistedObelisk</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_CorruptedObelisk</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_WarpedObelisk</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_MysteriousCargoUnnaturalCorpse</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_MysteriousCargoGoldenCube</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_MysteriousCargoRevenantSpine</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_FrenziedAnimals</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_PitGate</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_FleshmassHeart</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_UnnaturalDarkness</li>
+			<li>ME_40K_Mechanicus_Children_of_the_Omnissiah_Nociosphere</li>	
+		</tracks>
+    </MusicExpanded.ThemeDef>
+</Defs>
